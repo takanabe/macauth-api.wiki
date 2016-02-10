@@ -1,0 +1,1 @@
+[Mackun2 APIドキュメント](https://github.com/takanabe/macauth-api/blob/master/doc/api/toc.md)参照のこと
